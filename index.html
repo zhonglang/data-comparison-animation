@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据对比动画应用</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>数据对比动画应用</h1>
+        
+        <!-- 数据输入区域 -->
+        <div class="input-section">
+            <h2>数据输入</h2>
+            <textarea id="dataInput" placeholder="请输入JSON格式的数据..."></textarea>
+            <button id="loadData">加载数据</button>
+        </div>
+        
+        <!-- 控制面板 -->
+        <div class="control-panel">
+            <h2>控制面板</h2>
+            <select id="provinceSelect1">
+                <option value="">选择省份1</option>
+            </select>
+            <select id="provinceSelect2">
+                <option value="">选择省份2</option>
+            </select>
+            <button id="playAnimation">播放动画</button>
+            <button id="exportVideo">导出视频</button>
+        </div>
+        
+        <!-- 动画展示区域 (9:16比例) -->
+        <div class="animation-container">
+            <div class="animation-content">
+                <canvas id="chartCanvas"></canvas>
+            </div>
+        </div>
+        
+        <!-- 状态信息 -->
+        <div class="status-info">
+            <p id="statusMessage">请输入数据并选择省份</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
